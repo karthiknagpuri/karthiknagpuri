@@ -1,31 +1,90 @@
-# 💫About Me :
-💫About Me :
-🔭 I’m currently working on my Skills.
-🌱 I’m currently learning more about Flutter & Web 3.0.
-🤔 I’m looking for help with Exploring New Technologies.
-💬 Ask me about any tech-related stuff.
-📫 How to reach me: Email - karthiknagpuri@gmail.com
-😄 Pronouns: He/His
-⚡ Fun fact: I love light theme
+<div align="center">
 
-## 🌐Socials
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/karthiknagpuri) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/karthiknagpuri) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@karthiknagpuri) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/karthiknagpuri) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/karthiknagpuri) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/karthiknagpuri) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/karthiknagpuri) 
+# Karthik Nagapuri · `Zero`
 
-# 💻Tech Stack
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=azure-devops&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Scaleway](https://img.shields.io/badge/SCALEWAY-%234f0599.svg?style=for-the-badge&logo=scaleway&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊GitHub Stats :
-![](https://github-readme-stats.vercel.app/api?username=karthiknagpuri&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=karthiknagpuri&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=karthiknagpuri&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Zero isn't emptiness — it's infinite possibility.**
+<sub>The origin point from which everything begins.</sub>
 
-## 🏆GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=karthiknagpuri&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<br/>
 
-### ✍️Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[![Website](https://img.shields.io/badge/karthiknagpuri.com-0D0D0D?style=flat-square&logo=safari&logoColor=4ECDC4)](https://karthiknagpuri.com)
+[![X](https://img.shields.io/badge/@karthiknagpuri-0D0D0D?style=flat-square&logo=x&logoColor=white)](https://x.com/KarthikNagpuri)
+[![LinkedIn](https://img.shields.io/badge/linkedin-0D0D0D?style=flat-square&logo=linkedin&logoColor=4ECDC4)](https://www.linkedin.com/in/karthiknagpuri)
+[![Instagram](https://img.shields.io/badge/instagram-0D0D0D?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/karthiknagpuri)
+[![Email](https://img.shields.io/badge/karthiknagpuri@gmail.com-0D0D0D?style=flat-square&logo=gmail&logoColor=4ECDC4)](mailto:karthiknagpuri@gmail.com)
 
-### 😂Random Dev Meme
-<img src="https://random-memer.herokuapp.com/" width="512px"/>
+</div>
 
----
-[![](https://visitcount.itsvg.in/api?id=karthiknagpuri&icon=0&color=0)](https://visitcount.itsvg.in)
+```console
+zero@karthik ~ zsh
+$ whoami
+AI engineer × ecosystem builder — from a village in Telangana to
+building founder-first infrastructure across Bharat.
+
+$ cat mission.txt
+Democratizing AI & innovation across Bharat. Proving the next
+unicorn can come from anywhere.
+
+$ echo $PHILOSOPHY
+Zero (Sunya) paradoxically means both void and universe —
+you are nothing, and you are everything.
+```
+
+<br/>
+
+## → now building
+
+| | | |
+|---|---|---|
+| **[EvolveX](https://karthiknagpuri.com)** — Founder & CEO <br/><sub>Founder-first ecosystem infrastructure and discovery layer. 100+ early-stage startups evaluated, supported, and accelerated across Tier-2/3 India.</sub> | `2019 — now` | ![BUILDING](https://img.shields.io/badge/BUILDING-4ECDC4?style=flat-square) |
+| **Jagriti Yatra** — Manager, Selections & Alumni Relations <br/><sub>Co-creating selection systems for one of India's largest entrepreneurship platforms — thousands of applicants evaluated annually, 525 changemakers onboarded across Bharat.</sub> | `current` | ![LEADING](https://img.shields.io/badge/LEADING-C4785A?style=flat-square) |
+| **EdVenture Park** — Incubation Manager Fellow <br/><sub>Supporting 12+ startups with follow-on funding.</sub> | `current` | ![ENABLING](https://img.shields.io/badge/ENABLING-FFE66D?style=flat-square) |
+| **LooCafé / Ixora Group** — Head of Technology <br/><sub>"Most Innovative Company" by CII · UNDP Best Practice.</sub> | | ![SHIPPED](https://img.shields.io/badge/SHIPPED-9B59B6?style=flat-square) |
+| **Nexteen** — CTO & Co-Founder <br/><sub>Tech infrastructure connecting teenagers with real-world opportunities.</sub> | `exit` | ![TOOK EXIT](https://img.shields.io/badge/TOOK_EXIT-666666?style=flat-square) |
+
+<br/>
+
+## → recognition
+
+`Emergent Ventures — Mercatus Center, GMU` · `Kairos Founding Fellow (<5% acceptance)` · `Suzuki Fellow — Innovation Grant` · `25 Under 25 India` · `TEDx Speaker — Building Integrated Communities with Zero Mindset`
+
+<br/>
+
+## → writing
+
+Essays on building, philosophy, and the journey of being Zero — at [karthiknagpuri.com](https://karthiknagpuri.com)
+
+- **Why Middle India Will Birth the Next Unicorn** — <sub>a Raipur startup runs on 1/10th the burn of a Bangalore one; tier-2/3 founders understand frugality at a molecular level.</sub>
+- **The Train That Changed Everything** — <sub>500 aspiring entrepreneurs, 12 destinations, one train across India.</sub>
+- **Flow State: The Science of Being Zero** — <sub>ancient "sunya" describes the same state as flow.</sub>
+
+<br/>
+
+## → stack
+
+```console
+$ ls ~/stack
+ai/         python · pytorch · tensorflow · llm-apps · gemini · claude
+web/        typescript · react · node · supabase
+chain/      solidity
+cloud/      aws · gcp · cloudflare · vercel
+```
+
+<br/>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=karthiknagpuri&show_icons=true&hide_title=true&hide_rank=true&bg_color=0D0D0D&text_color=E8E6E3&icon_color=4ECDC4&border_color=1F1F1F&hide_border=false" alt="GitHub stats" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthiknagpuri&layout=compact&bg_color=0D0D0D&text_color=E8E6E3&title_color=4ECDC4&border_color=1F1F1F&hide_border=false&langs_count=6" alt="Top languages" height="150"/>
+
+<br/><br/>
+
+<sub>
+
+**Building something absurdly bold?** A founder with conviction, an investor exploring Bharat, or an institution designing ecosystems — I'm open to the right conversations.
+
+`you are nothing` · `you are everything`
+
+</sub>
+
+</div>
