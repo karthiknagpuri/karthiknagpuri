@@ -1,0 +1,28 @@
+name: Redraw the disc
+
+on:
+  schedule:
+    - cron: "40 18 * * *" # just after midnight in Hyderabad
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["plotter/**", ".github/workflows/redraw.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 plotter/plot.py "$GITHUB_REPOSITORY_OWNER"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # The drawing lives on its own one-commit branch, so main keeps a clean history.
+      - run: |
+          cd assets
+          git init -q -b art
+          git add disc-light.svg disc-dark.svg
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Redraw the disc"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY.git" art
